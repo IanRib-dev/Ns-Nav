@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul type="none">
+            <h1>Principal</h1>
+            <li>Dashboard</li>
+            <li>Operações</li>
+            <h1>Cadastro</h1>
+            <li>Cadastrar clientes</li>
+            <li>Cadastrar Embarcações</li>
+            <li>Cadastrar Serviços</li>
+            <li>Cadastrar Preços</li>
+            <h1>Relatórios</h1>
+            <li>Histórico</li>
+            <li>Nota de Serviço</li>
+        </ul>
+    </nav>
+
+    <div id="dashboard" class="cont">
+        <div class="card"><h1>clientes</h1>
+        <ul id="ultcli"></ul></div>
+        
+        <div class="card"><h1>Embarcações</h1>
+        <ul id="ultemb"></ul></div>
+        <div class="card"><h1>Serviços concluidos</h1>
+        <ul id="ultservi"></ul></div>
+        <div class="card"><h1>Ganhos Mensais</h1></div>
+
+        <div id="ultservico"><h1>Ultimos serviços</h1>
+        <table>
+
+        </table>
+        </div>
+    </div>
+
+    <div id="operaçao" class="cont">
+        <form action="">
+            <label for="cliente">Selecione o cliente</label>
+            <select id="cliente">
+
+            </select>
+            <br>
+            <label for="embarca">Selecione a embarcação</label>
+            <select id="embarca">
+
+            </select>
+            <br>
+            <label for="sevico">Selecione o servico</label>
+            <select id="sevico"></select>
+            <br>
+            <p>Digite o numero do protocolo</p>
+            <input type="text" id="protocolo">
+            <br>
+            <p>Digite a hora de inicio</p>
+            <input type="time" name="" id="inicio"> 
+            <br>
+            <p>Digite a hora de saida</p>
+            <input type="time" name="" id="fim">
+            <br>
+            <p>Digite a data do serviço</p>
+            <input type="date" name="" id="dia">
+            <br>
+
+            <button type="button">Enviar</button>
+        </form>
+    </div>
+    <div id="cadastrarcliente" class="cont">
+    <button id="cadcli">Cadastrar Clientes</button>
+    Clientes Cadastrados
+    <table id="clientescadstrados">        
+    </table>
+    </div>
+    <div id="cadastrarembarcacoes" class="cont">
+        <button id="cademb">Cadastrar Embarcações</button>
+        Ebarcações cadastradas
+        <table id="embarcacoescadastradas">
+
+        </table>
+    </div>
+    <div id="cadastrarservicos" class="cont">
+        <button id="cadser">Cadastrar Serviço</button>
+    </div>
+    <div id="cadastrarprecos" class="cont">
+        <form action="">
+            Escolha um Cliente:
+            <input type="text" id="clien">
+            <br>
+            Escolha um Serviço:
+            <input type="text" id="serv">
+
+            <br>
+
+            Escolha diga o preco:
+            <input type="text" name="" id="preco">
+
+            <button type="button" id="cadastrarpreco">Cadastrar Preco</button>
+        </form>
+    </div>
+
+    <div id="hist" class="cont">
+        <table id="hitorico"></table>
+    </div>
+    <div id="nota" class="cont">
+        <select name="" id="servi"></select>
+        <button>Gerar PDF</button>
+    </div>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
