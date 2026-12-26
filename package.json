@@ -1,0 +1,49 @@
+{
+  "name": "ns-nav",
+  "version": "1.0.0",
+  "description": "Sistema de gestão de serviços ",
+  "homepage": "https://github.com/ianserraoribeiro2006-dev/Ns-Nav#readme",
+  "bugs": {
+    "url": "https://github.com/ianserraoribeiro2006-dev/Ns-Nav/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ianserraoribeiro2006-dev/Ns-Nav.git"
+  },
+  "license": "ISC",
+  "author": "Ian Serrão Ribeiro",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "electron-rebuild -f -w better-sqlite3",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux",
+    "build:all": "electron-builder --win --linux"
+  },
+  "devDependencies": {
+    "electron": "^42.4.1",
+    "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "xlsx": "^0.18.5"
+  },
+  "build": {
+    "appId": "com.nsnav.id",
+    "productName": "Ns-Nav",
+    "win": {
+      "icon": "build/icone.ico",
+      "target": [
+        "nsis"
+      ]
+    },
+    "linux": {
+      "icon": "build/icone.png",
+      "target": [
+        "AppImage"
+      ]
+    }
+  }
+}
